@@ -1,1 +1,1 @@
-[[Bill]]s may be placed here to transfer them between the customer and the banker.
+[[Bills|Bill]] may be placed here to transfer them between a [[Customer]] and the banker.
