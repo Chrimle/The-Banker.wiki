@@ -1,0 +1,1 @@
+Some [[Customer]] requests may be [[Rejected|Reject Requests]].
