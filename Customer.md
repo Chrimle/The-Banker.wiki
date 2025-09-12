@@ -1,0 +1,1 @@
+A customer refers to anyone visiting the bank. A customer may request a withdraw or a deposit.
