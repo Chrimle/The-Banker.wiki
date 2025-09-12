@@ -1,0 +1,1 @@
+Bills may be placed here to transfer them between the customer and the banker.
