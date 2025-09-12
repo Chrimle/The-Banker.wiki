@@ -1,0 +1,1 @@
+© 2025 [Chrimle](https://www.chrimle.com/). All rights reserved.
