@@ -1,0 +1,1 @@
+Dispenses [[Receipts|Receipt]] to give to [[Customers|Customer]].
